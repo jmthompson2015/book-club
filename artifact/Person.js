@@ -5,6 +5,7 @@ const Person = {
   AGATHA_CHRISTIE: "Agatha Christie",
   AJ_FINN: "ajFinn",
   ALAN_BRADLEY: "alanBradley",
+  ALEX_FINLAY: "Alex Finlay",
   ALEX_MARWOOD: "alexMarwood",
   ALEX_MICHAELIDES: "alexMichaelides",
   ALEX_PAVESI: "alexPavesi",
@@ -36,6 +37,7 @@ const Person = {
   BRIDGET_FONDA: "bridgetFonda",
   CAROLINE_GRAHAM: "carolineGraham",
   CAROLINE_KEPNES: "carolineKepnes",
+  CARTER_WILSON: "Carter Wilson",
   CAZ_FREAR: "cazFrear",
   CHARLES_BRANDT: "charlesBrandt",
   CHARLES_TODD: "charlesTodd",
@@ -200,6 +202,7 @@ const Person = {
   ROGER_HOBBS: "rogerHobbs",
   ROSAMUND_PIKE: "rosamundPike",
   RUTH_WARE: "Ruth Ware",
+  SALLY_HEPWORTH: "Sally Hepworth",
   SALLY_WAINWRIGHT: "sallyWainwright",
   SAM_RAIMI: "samRaimi",
   SANDRA_BROWN: "sandraBrown",
@@ -256,11 +259,17 @@ Person.properties = {
     gr: "author/show/22307202.Alexandra_Benedict",
     lt: "author/benedictalexandra",
   },
+  [Person.ALEX_FINLAY]: {
+    first: "Alex",
+    last: "Finlay",
+    gr: "author/show/19976903.Alex_Finlay",
+  },
   [Person.ALICE_FEENEY]: {
     first: "Alice",
     last: "Feeney",
     gr: "author/show/15904689.Alice_Feeney",
     lt: "author/feeneyalice",
+    wiki: "Alice_Feeney",
   },
   [Person.AMY_TINTERA]: {
     first: "Amy",
@@ -285,6 +294,12 @@ Person.properties = {
     first: "Benjamin",
     last: "Stevenson",
     gr: "author/show/18206333.Benjamin_Stevenson",
+  },
+  [Person.CARTER_WILSON]: {
+    first: "Carter",
+    last: "Wilson",
+    gr: "author/show/6426909.Carter_Wilson",
+    wiki: "Carter_Wilson",
   },
   [Person.FABIAN_NICIEZA]: {
     first: "Fabian",
@@ -416,6 +431,12 @@ Person.properties = {
     imdb: "name/nm3405121",
     lt: "author/wareruth",
     wiki: "Ruth_Ware",
+  },
+  [Person.SALLY_HEPWORTH]: {
+    first: "Sally",
+    last: "Hepworth",
+    gr: "author/show/8123141.Sally_Hepworth",
+    wiki: "Sally_Hepworth",
   },
   [Person.SARAH_PEARSE]: {
     first: "Sarah",
@@ -1095,6 +1116,7 @@ Person.properties = {
   karinSlaughter: {
     first: "Karin",
     last: "Slaughter",
+    gr: "author/show/12504.Karin_Slaughter",
     imdb: "name/nm4901740",
     lt: "author/slaughterkarin",
     wiki: "Karin_Slaughter",

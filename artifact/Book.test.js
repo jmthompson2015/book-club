@@ -95,7 +95,7 @@ QUnit.test("Book.keys()", (assert) => {
 
   // Verify.
   assert.ok(result);
-  assert.equal(result.length, 283);
+  assert.equal(result.length, 289);
   assert.equal(R.head(result), Book.A_KILLER_CHRISTMAS);
   assert.equal(R.last(result), Book.YOU);
 });

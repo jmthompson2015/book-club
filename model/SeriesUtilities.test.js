@@ -14,7 +14,7 @@ QUnit.test("keysWithMeeting()", (assert) => {
   assert.equal(result.length, 75);
   const personHead = R.head(result);
   assert.ok(personHead);
-  assert.equal(personHead, "Murder She Wrote");
+  assert.equal(personHead, "Murder, She Wrote");
   const personLast = R.last(result);
   assert.ok(personLast);
   assert.equal(personLast, "Windsor Horne Lockwood III");

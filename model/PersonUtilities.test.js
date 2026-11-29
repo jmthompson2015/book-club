@@ -55,7 +55,7 @@ QUnit.test("keysWithMeeting()", (assert) => {
 
   // Verify.
   assert.ok(result);
-  assert.equal(result.length, 115);
+  assert.equal(result.length, 118);
   const personHead = R.head(result);
   assert.ok(personHead);
   assert.equal(personHead, "Jessica Fletcher");
@@ -70,7 +70,7 @@ QUnit.test("valuesWithMeeting()", (assert) => {
 
   // Verify.
   assert.ok(result);
-  assert.equal(result.length, 115);
+  assert.equal(result.length, 118);
   const personHead = R.head(result);
   assert.ok(personHead);
   assert.equal(personHead.first, "Agatha");
