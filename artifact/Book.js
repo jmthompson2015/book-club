@@ -385,7 +385,7 @@ Book.properties = {
   },
   [Book.IT_COULD_HAVE_BEEN_HER]: {
     authorKeys: [Person.LISA_JEWELL],
-    meeting: "2027.05.24",
+    meeting: "2027.02.22",
     dcl: "S114C1833440",
     gr: "book/show/242974649",
   },
@@ -419,7 +419,7 @@ Book.properties = {
   },
   [Book.MAD_MABEL]: {
     authorKeys: [Person.SALLY_HEPWORTH],
-    meeting: "2027.02.22",
+    meeting: "2027.05.24",
     dcl: "S114C1830164",
     gr: "book/show/231127044",
   },
