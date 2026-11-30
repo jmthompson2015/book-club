@@ -18,7 +18,7 @@ QUnit.test("dclSearchUrl()", (assert) => {
   // Verify.
   assert.equal(
     result,
-    "https://dcl.bibliocommons.com/v2/search?searchType=smart&query=Something+Something",
+    "https://dcl.bibliocommons.com/v2/search?searchType=smart&query=Something%20Something",
     `result = :${result}:`
   );
 });
@@ -44,7 +44,7 @@ QUnit.test("dclUrl()", (assert) => {
   // Verify.
   assert.equal(
     result,
-    "https://dcl.bibliocommons.com/item/show/1523223114",
+    "https://dcl.bibliocommons.com/v2/record/1523223114",
     `result = :${result}:`
   );
 });

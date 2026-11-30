@@ -2,7 +2,7 @@ const PersonUtilities = require("./PersonUtilities.js");
 
 const UrlGenerator = {};
 
-const DCL_PREFIX = "https://dcl.bibliocommons.com/item/show/";
+const DCL_PREFIX = "https://dcl.bibliocommons.com/v2/record/";
 const DCL_SEARCH =
   "https://dcl.bibliocommons.com/v2/search?searchType=smart&query=";
 const GR_PREFIX = "https://www.goodreads.com/";
@@ -34,7 +34,7 @@ const searchUrl = (prefix, item, replacement = "+") => {
 };
 
 // /////////////////////////////////////////////////////////////////////////////
-UrlGenerator.dclSearchUrl = (item) => searchUrl(DCL_SEARCH, item);
+UrlGenerator.dclSearchUrl = (item) => searchUrl(DCL_SEARCH, item, "%20");
 
 UrlGenerator.dclUrl = (item) =>
   item && item.dcl ? `${DCL_PREFIX}${item.dcl}` : null;
